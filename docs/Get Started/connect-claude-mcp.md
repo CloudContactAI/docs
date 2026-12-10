@@ -190,8 +190,9 @@ These read-only tools report on the email sending setup behind your account.
 
 ## Privacy and support
 
-- **Privacy policy:** https://cloudcontactai.com/cloud-contact-ai-privacy-policy/
-- **Terms:** https://cloudcontactai.com/terms-and-conditions/
-- **Support:** support@cloudcontactai.com
+- **Privacy policy:** [https://cloudcontactai.com/cloud-contact-ai-privacy-policy/](https://cloudcontactai.com/cloud-contact-ai-privacy-policy/)
+- **Terms:** [https://cloudcontactai.com/terms-and-conditions/](https://cloudcontactai.com/terms-and-conditions/)
+- **Support:** [support@cloudcontactai.com](mailto:support@cloudcontactai.com)
+- **Website -&#x20;**[https://cloudcontactai.com/claude/](https://cloudcontactai.com/claude/ "https://cloudcontactai.com/claude/")
 
 When you use the connector, Claude reads the CloudContactAI data needed to answer your request, such as contact details and message history, and Anthropic handles that data under its own terms and privacy policy. Only connect an account whose data you are comfortable sharing with Claude.
