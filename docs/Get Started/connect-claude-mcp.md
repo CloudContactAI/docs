@@ -5,6 +5,10 @@ hidden: false
 metadata:
   robots: index
 ---
+<Callout icon="🎉" theme="default">
+  ### **CloudContactAI is now in the Claude Connectors Directory.** You can add it to Claude in a few clicks, with no URL to copy. [Open the CloudContactAI listing](https://claude.ai/directory/connectors/cloudcontactai).
+</Callout>
+
 # CloudContactAI for Claude
 
 The CloudContactAI connector lets Claude work with your CloudContactAI account. Ask Claude to find a contact, build a list, draft and send an SMS or email campaign, check how a campaign performed, or look through your inbox, and it carries out the request using your account's data.
@@ -37,18 +41,33 @@ Here are some things you can ask Claude once the connector is added:
 - A CloudContactAI account with at least one client (sub-account) you can sign in to.
 - A Claude account. Adding a custom connector depends on your Claude plan and, on Team and Enterprise plans, your organization's settings. See Anthropic's guide to [custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
 
-## Connect Claude (OAuth)
+## Connect Claude
 
-OAuth is the recommended way to connect. You sign in with your CloudContactAI login and never handle an API key.
+### From the Claude Connectors Directory (recommended)
+
+1. Open the [CloudContactAI listing](https://claude.ai/directory/connectors/cloudcontactai) in the Claude Connectors Directory. You can also open **Settings**, go to **Connectors**, and search for **CloudContactAI**.
+2. Select **Connect**. A CloudContactAI sign-in page opens.
+3. Sign in, choose the account and client you want Claude to use, and approve access.
+4. In a Claude conversation, turn on the CloudContactAI connector.
+
+You sign in with your CloudContactAI login and never handle an API key. You can disconnect at any time from the Connectors page.
+
+<Callout icon="📘" theme="info">
+  ### On Team and Enterprise plans, an organization Owner may need to add the connector before members can use it.
+</Callout>
+
+### Add it manually as a custom connector
+
+If you can't use the directory, you can add the server yourself.
 
 1. In Claude, open **Settings** and go to **Connectors**.
 2. Choose **Add custom connector**.
 3. Enter the name **CloudContactAI** and the URL `https://mcp.cloudcontactai.com/mcp/v1`, then add it.
-4. Select **Connect**. A CloudContactAI sign-in page opens.
-5. Sign in, choose the account and client you want Claude to use, and approve access.
-6. Back in Claude, start a conversation and turn on the CloudContactAI connector for it.
+4. Select **Connect** and sign in as above.
 
-Claude can then use the connector in that conversation. You can disconnect it at any time from the same Connectors page.
+<Callout icon="📘" theme="info">
+  ### Use the URL exactly as shown, with no trailing slash. `/mcp/v1/` returns a 404.
+</Callout>
 
 ### Permissions (scopes)
 
