@@ -5,11 +5,6 @@ hidden: false
 metadata:
   robots: index
 ---
----
-title: "Connect Claude (MCP)"
-excerpt: "Connect Claude to your CloudContactAI account to manage contacts, send campaigns, and review messages and stats in plain language."
----
-
 # CloudContactAI for Claude
 
 The CloudContactAI connector lets Claude work with your CloudContactAI account. Ask Claude to find a contact, build a list, draft and send an SMS or email campaign, check how a campaign performed, or look through your inbox, and it carries out the request using your account's data.
